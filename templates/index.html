@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Smart Financial Health System for Small Business</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+body{background:#f0f2f5;font-family:Segoe UI,sans-serif}
+.navbar{background:linear-gradient(135deg,#1a237e,#283593)!important}
+.navbar-brand{font-weight:700;font-size:1.3rem}
+.kpi{border:none;border-radius:16px;padding:20px;color:#fff;text-align:center;transition:transform .2s}
+.kpi:hover{transform:translateY(-4px)}
+.kpi h2{font-size:1.8rem;font-weight:700;margin:8px 0}
+.kpi p{opacity:.9;margin:0;font-size:.85rem}
+.card-custom{background:#fff;border-radius:16px;padding:20px;box-shadow:0 2px 12px rgba(0,0,0,.06);margin-bottom:20px}
+.card-custom h5{font-weight:600;color:#1a237e}
+.biz-card{background:#fff;border-radius:12px;padding:16px;margin-bottom:12px;border-left:5px solid #1a237e;transition:all .2s;text-decoration:none;color:inherit;display:block}
+.biz-card:hover{transform:translateX(8px);box-shadow:0 4px 16px rgba(0,0,0,.1);color:inherit}
+.biz-card h6{font-weight:600;color:#1a237e;margin-bottom:4px}
+footer{background:#1a237e;color:#fff;padding:16px;text-align:center;margin-top:40px}
+</style>
+</head>
+<body>
+<nav class="navbar navbar-dark"><div class="container">
+<a class="navbar-brand" href="/">Smart Financial Health System for Small Business</a>
+<div class="navbar-nav d-flex flex-row gap-3">
+<a class="nav-link text-white" href="/">Home</a>
+<a class="nav-link text-white" href="/anomalies">Anomalies</a>
+<a class="nav-link text-white" href="/health">Health</a>
+<a class="nav-link text-white" href="/recommendations">Tips</a>
+<a class="nav-link text-white" href="/forecast">Forecast</a>
+<a class="nav-link text-white fw-bold" href="/upload">Upload Data</a>
+</div></div></nav>
+<div class="container mt-4">
+<div class="row mb-4">
+<div class="col-md-3"><div class="kpi" style="background:linear-gradient(135deg,#1b5e20,#2e7d32)"><p>Total Revenue</p><h2>{{total_rev}}</h2></div></div>
+<div class="col-md-3"><div class="kpi" style="background:linear-gradient(135deg,#0d47a1,#1565c0)"><p>Total Profit</p><h2>{{total_profit}}</h2></div></div>
+<div class="col-md-3"><div class="kpi" style="background:linear-gradient(135deg,#e65100,#ef6c00)"><p>Avg Margin</p><h2>{{avg_margin}}%</h2></div></div>
+<div class="col-md-3"><div class="kpi" style="background:linear-gradient(135deg,#4a148c,#6a1b9a)"><p>Avg Health</p><h2>{{avg_health}}/100</h2></div></div>
+</div>
+<div class="row">
+<div class="col-md-8">
+<div class="card-custom"><h5>Monthly Revenue vs Expenses vs Profit</h5><canvas id="trendChart" height="120"></canvas></div>
+<div class="card-custom"><h5>Revenue by Business</h5><canvas id="bizChart" height="100"></canvas></div>
+</div>
+<div class="col-md-4">
+<h5 style="color:#1a237e;font-weight:700">Select a Business</h5>
+{% for b in businesses %}
+<a href="/business/{{b.business_id}}" class="biz-card">
+<h6>{{b.business_name}}</h6>
+<small>{{b.business_type}} | {{b.city}} | Health: {{b.health_score}}/100</small>
+</a>
+{% endfor %}
+<a href="/upload" class="biz-card" style="border-color:#2e7d32;background:#e8f5e9">
+<h6 style="color:#2e7d32">Upload Your Business Data</h6>
+<small>Get instant anomaly detection and insights for YOUR business</small>
+</a>
+</div></div></div>
+<footer><p style="margin:0">Smart Financial Health System for Small Business | Nebulon 26 Hackathon | Smart Financial Health System | Smart Financial Health System | Smart Financial Health System | Smart Financial Health System | Smart Financial Health System</p></footer>
+<script>
+new Chart(document.getElementById("trendChart"),{type:"line",data:{labels:{{chart_labels|safe}},datasets:[{label:"Revenue",data:{{chart_revenue|safe}},borderColor:"#2e7d32",backgroundColor:"rgba(46,125,50,.1)",fill:true,tension:.3},{label:"Expenses",data:{{chart_expenses|safe}},borderColor:"#c62828",backgroundColor:"rgba(198,40,40,.1)",fill:true,tension:.3},{label:"Profit",data:{{chart_profit|safe}},borderColor:"#1565c0",backgroundColor:"rgba(21,101,192,.1)",fill:true,tension:.3}]},options:{responsive:true,plugins:{legend:{position:"top"}}}});
+new Chart(document.getElementById("bizChart"),{type:"bar",data:{labels:{{biz_names|safe}},datasets:[{label:"Revenue",data:{{biz_revenues|safe}},backgroundColor:"#1565c0"}]},options:{responsive:true,indexAxis:"y"}});
+</script>
+</body></html>

@@ -1,0 +1,328 @@
+Date,Total Sales,Service Type,Staff,Remarks
+01/01/2024,7900/-,Pedicure,priya,appointment
+02-01-2024,Rs 12467,Haircut,Rina,upi
+03-01-2024,Rs.5030,Haircut,Rina,
+04-01-2024,4186,Haircut,Rina,CASH
+05/01/2024,Rs.10187,Haircut,priya,regular
+2024-01-06,19502,Waxing,Kavita,
+07-01-2024,Rs 980,Haircut,priya,walk-in
+08-01-2024,9182,Haircut,,
+2024-01-09,Rs.7201,Waxing,,
+2024-01-10,Rs.6091,Pedicure,,
+11-01-2024,8111/-,Waxing,KAVITA,
+2024-01-12,10668/-,Haircut,Kavita,
+2024-01-13,Rs 15866,Waxing,Priya,
+14/01/2024,18089/-,Hair Color,Priya,upi
+2024-01-16,Rs 10146,Haircut,priya,
+2024-01-17,Rs 4158,Haircut,priya,
+18-01-2024,Rs.4112,Haircut,Rina,CASH
+2024-01-19,Rs 12369,Hair Color,Priya,appointment
+20/01/2024,13205/-,Pedicure,,
+21-01-2024,8035,Pedicure,KAVITA,CASH
+2024-01-22,9713,Hair Color,priya,CASH
+2024-01-23,Rs 4284,Haircut,,upi
+24/01/2024,Rs 10568,Facial,priya,
+25-01-2024,7827,Haircut,,
+26-01-2024,8053,Bridal,Rina,
+27/01/2024,11956/-,Pedicure,,
+28-01-2024,7419/-,Bridal,Rina,
+29-01-2024,1035,Facial,,walk-in
+2024-01-30,Rs 11745,Haircut,,
+31/01/2024,11039/-,Haircut,,CASH
+2024-02-01,Rs 4295,Haircut,KAVITA,upi
+2024-02-02,Rs.6789,Pedicure,Priya,walk-in
+2024-02-03,Rs.16995,Bridal,,
+04/02/2024,18902,Bridal,priya,upi
+2024-02-06,7989/-,Hair Color,,
+07/02/2024,Rs 10213,Pedicure,priya,
+2024-02-08,Rs.5827,Hair Color,priya,upi
+09/02/2024,Rs.6070,Waxing,Kavita,walk-in
+10/02/2024,Rs.18359,Haircut,,
+11/02/2024,19694/-,Haircut,,appointment
+12/02/2024,822,Waxing,Rina,
+13-02-2024,Rs 12642,Waxing,,upi
+14/02/2024,Rs.3510,Pedicure,Kavita,upi
+15/02/2024,10729,Pedicure,priya,appointment
+16/02/2024,12384,Haircut,,walk-in
+2024-02-17,Rs.9656,Haircut,,upi
+18-02-2024,Rs 19292,Bridal,Kavita,
+2024-02-20,Rs 4868,Haircut,Kavita,
+21/02/2024,Rs.8806,Haircut,Kavita,regular
+22/02/2024,Rs 8930,Bridal,,upi
+23-02-2024,Rs.6638,Facial,,upi
+2024-02-24,Rs.8869,Waxing,,regular
+25/02/2024,11959/-,Haircut,Priya,regular
+27-02-2024,Rs 11883,Pedicure,,
+28/02/2024,Rs 6904,Bridal,priya,
+29-02-2024,6046,Hair Color,,upi
+01/03/2024,Rs.8319,Pedicure,,
+02/03/2024,9700/-,Facial,,
+03-03-2024,6428,Hair Color,,walk-in
+2024-03-05,8720/-,Pedicure,priya,regular
+06/03/2024,3362,Haircut,,
+07/03/2024,Rs 6634,Facial,Rina,CASH
+08-03-2024,Rs.6862,Hair Color,,appointment
+09/03/2024,Rs.20342,Haircut,,regular
+10-03-2024,2323,Haircut,Priya,appointment
+12/03/2024,Rs 12291,Waxing,priya,upi
+2024-03-13,Rs.4568,Facial,Kavita,
+2024-03-14,11373,Haircut,,
+2024-03-15,Rs 5607,Hair Color,,
+2024-03-16,7801/-,Bridal,Rina,walk-in
+2024-03-17,18482/-,Hair Color,Priya,regular
+2024-03-19,Rs.5327,Haircut,priya,CASH
+20-03-2024,Rs.7475,Facial,,walk-in
+2024-03-21,11444,Facial,Priya,upi
+22/03/2024,Rs.9264,Haircut,KAVITA,walk-in
+23-03-2024,Rs 15782,Pedicure,Kavita,walk-in
+2024-03-24,8410,Waxing,,
+25/03/2024,Rs.4548,Bridal,Rina,
+2024-03-26,Rs.5301,Haircut,,
+2024-03-27,8172,Haircut,,regular
+2024-03-28,Rs 4191,Hair Color,priya,appointment
+29/03/2024,Rs 6707,Pedicure,Kavita,upi
+2024-03-30,13305,Hair Color,priya,
+31-03-2024,Rs.10140,Hair Color,Rina,
+02/04/2024,7180/-,Bridal,Kavita,
+03-04-2024,Rs.9414,Hair Color,,upi
+2024-04-04,Rs.3576,Pedicure,KAVITA,
+05-04-2024,Rs.11634,Bridal,KAVITA,CASH
+06/04/2024,Rs.21611,Hair Color,KAVITA,upi
+2024-04-07,10761,Waxing,priya,appointment
+09/04/2024,3359/-,Hair Color,KAVITA,
+10/04/2024,4903,Facial,priya,
+11/04/2024,35577/-,Pedicure,Rina,
+2024-04-12,9897/-,Haircut,KAVITA,
+13-04-2024,Rs 13659,Pedicure,Rina,
+14/04/2024,18294,Haircut,priya,
+16/04/2024,Rs 6233,Haircut,,upi
+17/04/2024,7266/-,Waxing,priya,upi
+18/04/2024,10724/-,Haircut,Rina,regular
+19/04/2024,10632,Waxing,priya,
+20/04/2024,7805,Hair Color,priya,
+21/04/2024,20479/-,Facial,Priya,walk-in
+2024-04-23,Rs 397,Haircut,,
+24/04/2024,Rs 9347,Waxing,Priya,upi
+25-04-2024,Rs 8152,Waxing,,
+2024-04-26,Rs 12566,Pedicure,priya,
+27-04-2024,Rs 15319,Haircut,Rina,walk-in
+2024-04-28,10073,Haircut,Kavita,appointment
+30-04-2024,Rs 8563,Haircut,,CASH
+2024-05-01,12474/-,Bridal,KAVITA,
+02-05-2024,Rs.7827,Haircut,priya,regular
+03-05-2024,Rs 816,Facial,priya,regular
+2024-05-04,Rs.7369,Haircut,Kavita,
+2024-05-05,Rs.14982,Waxing,Kavita,
+06-05-2024,6618/-,Haircut,,upi
+2024-05-07,12397/-,Haircut,priya,
+08-05-2024,Rs.12650,Haircut,KAVITA,appointment
+2024-05-09,Rs.7792,Bridal,Priya,upi
+10-05-2024,22851/-,Facial,Rina,regular
+11-05-2024,Rs 17030,Bridal,KAVITA,regular
+12/05/2024,Rs 12587,Haircut,,appointment
+14-05-2024,4927,Haircut,,
+15/05/2024,Rs.8531,Bridal,,
+16/05/2024,Rs 4895,Bridal,Rina,walk-in
+17/05/2024,Rs.8597,Haircut,Kavita,walk-in
+2024-05-18,Rs 14578,Haircut,Rina,upi
+2024-05-19,16035,Haircut,,
+2024-05-21,Rs 9439,Haircut,,upi
+2024-05-22,Rs 7880,Bridal,,
+2024-05-23,11535/-,Facial,Priya,
+24/05/2024,Rs 6499,Pedicure,Rina,CASH
+25/05/2024,20058/-,Pedicure,Kavita,
+2024-05-26,21376,Waxing,Kavita,appointment
+28-05-2024,3812/-,Facial,Priya,walk-in
+2024-05-29,Rs 9134,Waxing,Kavita,walk-in
+30-05-2024,7454,Haircut,,regular
+31/05/2024,Rs 11460,Bridal,Kavita,upi
+01/06/2024,9187/-,Haircut,Rina,CASH
+2024-06-02,15714/-,Haircut,Kavita,walk-in
+2024-06-04,8224/-,Haircut,,CASH
+2024-06-05,Rs 36873,Waxing,,
+2024-06-06,8463/-,Waxing,Kavita,appointment
+07/06/2024,Rs.11153,Haircut,Rina,upi
+08-06-2024,Rs.20559,Haircut,Priya,CASH
+09-06-2024,Rs 17119,Haircut,Kavita,
+10-06-2024,3412/-,Haircut,Kavita,
+2024-06-11,4647/-,Haircut,priya,
+12-06-2024,Rs 6370,Pedicure,Priya,upi
+2024-06-13,7713,Facial,,
+14-06-2024,Rs.6894,Bridal,,
+15/06/2024,Rs 15381,Haircut,Kavita,
+2024-06-16,Rs 19405,Waxing,Rina,
+2024-06-17,5291,Hair Color,,walk-in
+18-06-2024,8813/-,Hair Color,Rina,
+2024-06-19,5588,Haircut,Rina,
+20-06-2024,Rs 9933,Haircut,,CASH
+21/06/2024,Rs.1024,Haircut,Priya,CASH
+2024-06-22,Rs.18719,Hair Color,KAVITA,regular
+23/06/2024,Rs.11826,Facial,KAVITA,
+25/06/2024,11066/-,Hair Color,Priya,regular
+26/06/2024,10650/-,Waxing,KAVITA,CASH
+2024-06-27,Rs 10551,Facial,Priya,upi
+28-06-2024,952,Waxing,Priya,CASH
+2024-06-29,945/-,Haircut,Priya,regular
+30-06-2024,29919/-,Facial,priya,
+02/07/2024,6202,Haircut,KAVITA,
+03-07-2024,6150,Facial,,
+04-07-2024,Rs.4982,Pedicure,,
+05/07/2024,6334/-,Facial,Kavita,
+06/07/2024,9540/-,Haircut,Rina,upi
+07/07/2024,14308/-,Haircut,KAVITA,
+2024-07-09,Rs 3152,Bridal,priya,appointment
+10-07-2024,Rs.192,Haircut,Priya,walk-in
+11/07/2024,Rs 7590,Hair Color,Priya,
+12/07/2024,Rs.4572,Waxing,Rina,walk-in
+13/07/2024,4593,Haircut,,CASH
+14/07/2024,5467,Haircut,Priya,appointment
+2024-07-16,2242/-,Facial,,
+17/07/2024,6227/-,Haircut,Rina,upi
+18/07/2024,Rs.2157,Hair Color,Priya,appointment
+19-07-2024,Rs.7513,Pedicure,Rina,appointment
+20/07/2024,5199,Pedicure,Rina,
+21-07-2024,7904/-,Waxing,priya,appointment
+23-07-2024,Rs.3050,Facial,Rina,appointment
+24/07/2024,3783/-,Pedicure,Rina,regular
+2024-07-25,Rs.3017,Haircut,KAVITA,CASH
+26-07-2024,Rs.5510,Haircut,Kavita,
+27-07-2024,Rs 4814,Haircut,Rina,
+28/07/2024,Rs.6895,Waxing,KAVITA,upi
+29/07/2024,5081,Pedicure,KAVITA,upi
+30/07/2024,Rs 2170,Haircut,priya,
+31/07/2024,Rs 2304,Facial,Priya,walk-in
+2024-08-01,6916,Haircut,priya,upi
+02/08/2024,2427,Haircut,Kavita,upi
+03-08-2024,Rs 6893,Haircut,Rina,walk-in
+04-08-2024,Rs 6151,Pedicure,,
+2024-08-05,Rs.7387,Facial,,appointment
+06/08/2024,Rs.4919,Pedicure,Kavita,
+2024-08-07,Rs.4376,Waxing,,
+08-08-2024,Rs 5267,Hair Color,priya,
+09-08-2024,5700,Hair Color,Rina,
+2024-08-10,11452/-,Haircut,priya,walk-in
+11-08-2024,Rs 5241,Waxing,KAVITA,
+13-08-2024,2070/-,Haircut,Kavita,appointment
+14-08-2024,4751/-,Haircut,Rina,appointment
+15-08-2024,3202,Hair Color,priya,CASH
+2024-08-16,5882/-,Haircut,KAVITA,appointment
+17/08/2024,11378,Facial,priya,CASH
+18/08/2024,1253/-,Haircut,KAVITA,appointment
+2024-08-20,Rs 555,Haircut,priya,
+21/08/2024,Rs.4353,Bridal,,CASH
+22/08/2024,Rs.2441,Pedicure,priya,regular
+23/08/2024,Rs.4517,Bridal,Priya,walk-in
+24-08-2024,7100,Facial,Priya,CASH
+25/08/2024,Rs.10448,Pedicure,KAVITA,appointment
+27-08-2024,Rs.2904,Hair Color,Kavita,
+2024-08-28,Rs 4337,Hair Color,Priya,
+29-08-2024,745/-,Bridal,,CASH
+30-08-2024,Rs.505,Bridal,priya,appointment
+31/08/2024,Rs 25116,Waxing,Priya,
+01-09-2024,Rs 8669,Haircut,Priya,
+03/09/2024,Rs.12740,Bridal,,regular
+2024-09-04,12142/-,Facial,,appointment
+05-09-2024,Rs 11296,Haircut,KAVITA,appointment
+06-09-2024,8237,Bridal,,walk-in
+07/09/2024,Rs 13687,Hair Color,KAVITA,CASH
+08-09-2024,Rs.15355,Haircut,Kavita,
+10-09-2024,7663/-,Pedicure,Priya,regular
+11/09/2024,Rs.6557,Haircut,Rina,
+12-09-2024,6155,Haircut,Rina,appointment
+13-09-2024,Rs.30462,Haircut,,regular
+14-09-2024,Rs.22601,Bridal,Kavita,CASH
+2024-09-15,22057,Haircut,KAVITA,regular
+2024-09-17,3380,Hair Color,Rina,
+18-09-2024,6456/-,Hair Color,KAVITA,
+2024-09-19,11500,Haircut,priya,
+2024-09-20,Rs.7972,Haircut,Kavita,
+21-09-2024,1274/-,Haircut,,CASH
+2024-09-22,Rs 22289,Haircut,Kavita,
+23/09/2024,12205,Bridal,priya,upi
+24/09/2024,4312,Haircut,priya,
+25-09-2024,Rs 4190,Waxing,Rina,
+2024-09-26,5048,Haircut,Kavita,
+27/09/2024,583,Waxing,KAVITA,regular
+2024-09-28,Rs.15889,Hair Color,Priya,walk-in
+29-09-2024,17039,Bridal,,
+01/10/2024,5575/-,Haircut,Rina,regular
+02/10/2024,16571,Bridal,KAVITA,
+03-10-2024,6138/-,Haircut,,CASH
+04/10/2024,Rs 11576,Haircut,priya,
+2024-10-05,27890/-,Bridal,Priya,
+06-10-2024,Rs 21834,Haircut,KAVITA,
+08/10/2024,10642,Haircut,KAVITA,CASH
+09/10/2024,Rs.10572,Bridal,priya,
+2024-10-10,Rs 9706,Waxing,Kavita,
+11-10-2024,15447/-,Haircut,KAVITA,
+12-10-2024,31195,Pedicure,Rina,CASH
+13-10-2024,26415,Hair Color,,
+15-10-2024,Rs 8998,Haircut,KAVITA,walk-in
+2024-10-16,18026,Haircut,KAVITA,upi
+2024-10-17,10620,Haircut,,upi
+18-10-2024,Rs.16619,Pedicure,,appointment
+2024-10-19,Rs.25881,Hair Color,priya,
+2024-10-20,Rs.14082,Haircut,,
+2024-10-22,583/-,Hair Color,Priya,
+23/10/2024,14048/-,Hair Color,priya,upi
+24-10-2024,Rs.10907,Pedicure,KAVITA,
+25/10/2024,Rs 13122,Pedicure,KAVITA,regular
+2024-10-26,990,Bridal,,
+2024-10-27,12836/-,Facial,KAVITA,
+29/10/2024,Rs 13882,Haircut,Rina,upi
+2024-10-30,Rs 16011,Pedicure,Rina,walk-in
+31/10/2024,Rs 896,Haircut,Priya,CASH
+2024-11-01,13125,Haircut,priya,
+2024-11-02,Rs.12424,Haircut,Rina,walk-in
+03/11/2024,Rs.9383,Bridal,Rina,
+05-11-2024,Rs 14891,Facial,Kavita,
+2024-11-06,Rs.16862,Bridal,,
+07/11/2024,Rs 7836,Facial,Priya,
+08/11/2024,Rs.11482,Pedicure,,appointment
+09-11-2024,Rs 21814,Bridal,priya,regular
+10/11/2024,Rs 34968,Pedicure,KAVITA,walk-in
+2024-11-12,8646/-,Waxing,,
+2024-11-13,12287,Haircut,,
+2024-11-14,Rs 4972,Waxing,,walk-in
+15-11-2024,Rs.843,Facial,,
+16/11/2024,Rs.11332,Facial,,
+17/11/2024,15840/-,Haircut,,appointment
+19-11-2024,Rs 14413,Haircut,priya,appointment
+2024-11-20,Rs.9590,Bridal,Priya,CASH
+21/11/2024,18904/-,Facial,Kavita,upi
+2024-11-22,Rs 15869,Facial,Priya,
+23-11-2024,10901/-,Hair Color,,
+24/11/2024,Rs 34188,Pedicure,KAVITA,
+26/11/2024,18335,Waxing,Priya,appointment
+27/11/2024,Rs 18540,Haircut,,walk-in
+28-11-2024,Rs 10569,Haircut,Priya,CASH
+29/11/2024,15751,Pedicure,,
+30/11/2024,Rs 17069,Bridal,Priya,CASH
+01/12/2024,Rs.28854,Bridal,priya,
+2024-12-02,14065,Haircut,Rina,
+03-12-2024,9663/-,Hair Color,,
+04/12/2024,1812,Bridal,KAVITA,
+05/12/2024,24885,Haircut,,
+06-12-2024,11369,Bridal,KAVITA,
+07/12/2024,10704/-,Haircut,Priya,upi
+08-12-2024,Rs.12708,Haircut,Priya,
+10-12-2024,15709/-,Waxing,KAVITA,
+2024-12-11,Rs.6721,Haircut,priya,
+12/12/2024,Rs 4891,Pedicure,,CASH
+13/12/2024,14770/-,Pedicure,Kavita,
+2024-12-14,2548,Haircut,Rina,appointment
+15/12/2024,9123,Haircut,,upi
+17-12-2024,Rs.11485,Facial,,
+18-12-2024,Rs.14668,Haircut,Priya,regular
+2024-12-19,8905,Facial,,
+2024-12-20,18118,Facial,Kavita,CASH
+21/12/2024,Rs 25003,Waxing,,
+22-12-2024,17806/-,Waxing,Priya,CASH
+24/12/2024,5582/-,Hair Color,priya,regular
+2024-12-25,Rs.6764,Haircut,Kavita,
+2024-12-26,14768/-,Pedicure,Kavita,regular
+27/12/2024,Rs.7966,Waxing,Priya,appointment
+28/12/2024,32138/-,Bridal,Rina,
+2024-12-29,28710/-,Waxing,KAVITA,
+2024-12-30,17735,Pedicure,KAVITA,appointment
+2024-12-31,11701/-,Waxing,Priya,upi

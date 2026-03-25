@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html><head><title>Select Column</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>body{background:#f0f2f5;font-family:Segoe UI,sans-serif}.navbar{background:linear-gradient(135deg,#1a237e,#283593)!important}.card-custom{background:#fff;border-radius:16px;padding:20px;box-shadow:0 2px 12px rgba(0,0,0,.06);margin-bottom:20px}footer{background:#1a237e;color:#fff;padding:16px;text-align:center;margin-top:40px}</style></head>
+<body><nav class="navbar navbar-dark"><div class="container"><a class="navbar-brand" href="/">Smart Financial Health</a></div></nav>
+<div class="container mt-4">
+<h3 style="color:#1a237e;font-weight:700">File Uploaded Successfully!</h3>
+<div class="alert alert-success">Loaded <strong>{{total_rows}}</strong> rows from <strong>{{filename}}</strong></div>
+<div class="card-custom"><h5 style="color:#1a237e">Data Preview</h5>{{preview|safe}}</div>
+<div class="card-custom"><h5 style="color:#1a237e">Column Information</h5>
+<table class="table table-sm table-striped"><thead class="table-dark"><tr><th>Column</th><th>Type</th><th>Non-Null</th><th>Null</th></tr></thead><tbody>{% for c in col_info %}<tr><td>{{c.name}}</td><td>{{c.type}}</td><td>{{c.non_null}}</td><td>{{c.null}}</td></tr>{% endfor %}</tbody></table></div>
+<div class="card-custom"><h5 style="color:#1a237e">Select Revenue Column</h5><p>Which column contains your daily revenue/sales amount?</p>
+<form method="post" action="/upload/analyze">
+<input type="hidden" name="filename" value="{{filename}}">
+<select name="revenue_col" class="form-select mb-3" style="max-width:400px">{% for c in numeric_cols %}<option value="{{c}}">{{c}}</option>{% endfor %}</select>
+<button type="submit" class="btn btn-primary btn-lg">Run Anomaly Detection</button>
+</form></div></div>
+<footer><p style="margin:0">Smart Financial Health System for Small Business</p></footer></body></html>

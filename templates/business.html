@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>{{b.business_name}}</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+body{background:#f0f2f5;font-family:Segoe UI,sans-serif}
+.navbar{background:linear-gradient(135deg,#1a237e,#283593)!important}
+.kpi{border:none;border-radius:16px;padding:16px;color:#fff;text-align:center}
+.kpi h2{font-size:1.5rem;font-weight:700;margin:4px 0}
+.card-custom{background:#fff;border-radius:16px;padding:20px;box-shadow:0 2px 12px rgba(0,0,0,.06);margin-bottom:20px}
+.card-custom h5{font-weight:600;color:#1a237e}
+.anomaly-card{background:#fff;border-radius:12px;padding:12px;margin-bottom:8px;border-left:5px solid}
+.anom-Critical{border-color:#d32f2f;background:#ffebee}
+.anom-High{border-color:#f57c00;background:#fff3e0}
+.anom-Info{border-color:#1976d2;background:#e3f2fd}
+.rec-card{background:#f5f5f5;padding:12px;border-radius:10px;border-left:4px solid #1a237e;margin:8px 0}
+footer{background:#1a237e;color:#fff;padding:16px;text-align:center;margin-top:40px}
+</style>
+</head>
+<body>
+<nav class="navbar navbar-dark"><div class="container"><a class="navbar-brand" href="/">Smart Financial Health System</a>
+<div class="navbar-nav d-flex flex-row gap-3"><a class="nav-link text-white" href="/">Home</a><a class="nav-link text-white" href="/anomalies">Anomalies</a><a class="nav-link text-white" href="/health">Health</a><a class="nav-link text-white" href="/upload">Upload</a></div></div></nav>
+<div class="container mt-4">
+<div class="d-flex justify-content-between mb-3"><div><h3 style="color:#1a237e;font-weight:700;margin:0">{{b.business_name}}</h3><p class="text-muted">{{b.business_type}} | {{b.city}}</p></div><a href="/" class="btn btn-outline-primary">Back</a></div>
+<div class="row mb-4">
+<div class="col"><div class="kpi" style="background:#1b5e20"><p>Revenue</p><h2>{{b.total_revenue_fmt}}</h2></div></div>
+<div class="col"><div class="kpi" style="background:#b71c1c"><p>Expenses</p><h2>{{b.total_expenses_fmt}}</h2></div></div>
+<div class="col"><div class="kpi" style="background:#0d47a1"><p>Profit</p><h2>{{b.total_profit_fmt}}</h2></div></div>
+<div class="col"><div class="kpi" style="background:#e65100"><p>Margin</p><h2>{{b.avg_profit_margin}}%</h2></div></div>
+<div class="col"><div class="kpi" style="background:#4a148c"><p>Health</p><h2>{{b.health_score}}/100</h2></div></div>
+</div>
+<div class="row"><div class="col-md-8"><div class="card-custom"><h5>Monthly P&L</h5><canvas id="pnlChart" height="110"></canvas></div></div>
+<div class="col-md-4"><div class="card-custom"><h5>Payments</h5><canvas id="payChart" height="180"></canvas></div></div></div>
+<div class="row"><div class="col-md-6"><div class="card-custom"><h5>Margin Trend</h5><canvas id="marginChart" height="120"></canvas></div></div>
+<div class="col-md-6"><div class="card-custom"><h5>Health Breakdown</h5><canvas id="scoreChart" height="120"></canvas></div></div></div>
+<div class="row">
+<div class="col-md-4"><h5 style="color:#1a237e;font-weight:700">Insights</h5><div class="card-custom"><p>Best: <strong>{{b.best_month}}</strong></p><p>Worst: <strong>{{b.worst_month}}</strong></p><p>Top: <strong>{{b.top_selling_category}}</strong></p><p>Payment: <strong>{{b.top_payment_method}}</strong></p><p>Loss Days: <strong>{{b.loss_day_pct}}%</strong></p></div></div>
+<div class="col-md-4"><h5 style="color:#1a237e;font-weight:700">Anomalies</h5>{% for a in anomalies %}<div class="anomaly-card anom-{{a.severity}}"><strong>[{{a.severity}}] {{a.title}}</strong><br><small>{{a.date}}</small><br><small>{{a.recommendation}}</small></div>{% endfor %}</div>
+<div class="col-md-4"><h5 style="color:#1a237e;font-weight:700">Recommendations</h5>{% for r in recs %}<div class="rec-card"><strong>{{r.title}}</strong><br><small>{{r.recommendation}}</small></div>{% endfor %}
+<h5 style="color:#1a237e;font-weight:700;margin-top:16px">Forecast</h5>{% for f in forecasts %}<div class="rec-card"><strong>{{f.title}}</strong><br><small>{{f.message}}</small></div>{% endfor %}</div></div></div>
+<footer><p style="margin:0">Smart Financial Health System for Small Business</p></footer>
+<script>
+new Chart(document.getElementById("pnlChart"),{type:"bar",data:{labels:{{pnl_labels|safe}},datasets:[{label:"Revenue",data:{{pnl_revenue|safe}},backgroundColor:"#2e7d32"},{label:"Expenses",data:{{pnl_expenses|safe}},backgroundColor:"#c62828"},{label:"Profit",data:{{pnl_profit|safe}},type:"line",borderColor:"#1565c0",fill:false,tension:.3}]},options:{responsive:true}});
+new Chart(document.getElementById("payChart"),{type:"doughnut",data:{labels:{{pay_labels|safe}},datasets:[{data:{{pay_values|safe}},backgroundColor:["#2e7d32","#1565c0","#c62828","#9e9e9e"]}]}});
+new Chart(document.getElementById("marginChart"),{type:"line",data:{labels:{{pnl_labels|safe}},datasets:[{label:"Margin",data:{{pnl_margin|safe}},borderColor:"#2e7d32",fill:false,tension:.3}]}});
+new Chart(document.getElementById("scoreChart"),{type:"bar",data:{labels:{{score_labels|safe}},datasets:[{data:{{score_values|safe}},backgroundColor:["#2e7d32","#1565c0","#f57c00","#6a1b9a","#00838f","#c62828"]}]},options:{scales:{y:{max:18}}}});
+</script></body></html>
